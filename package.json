@@ -1,0 +1,11 @@
+{
+  "name": "nail-art-website",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node booking-system/server.js",
+    "postinstall": "cd booking-system && npm install --production"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

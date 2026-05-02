@@ -1,0 +1,7 @@
+[DB] Database ready at C:\Users\ofira\spider\booking-system\db\appointments.sqlite
+
+🌸 Nail Booking Server running on http://localhost:3001
+   Widget:     http://localhost:3001/booking/widget.js
+   Admin:      http://localhost:3001/booking/admin.html
+   API health: http://localhost:3001/api/health
+

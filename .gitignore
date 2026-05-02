@@ -1,0 +1,7 @@
+node_modules/
+booking-system/node_modules/
+booking-system/db/appointments.sqlite
+booking-system/.env
+.env
+*.sqlite
+*.db

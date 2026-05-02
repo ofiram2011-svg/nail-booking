@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp .env.example .env)",
+      "Bash(copy .env.example .env)",
+      "Bash(node server.js)",
+      "Bash(curl -s http://localhost:3001/api/health)",
+      "Bash(node -e \"const {Database} = require\\('node-sqlite3-wasm'\\); const db = new Database\\(':memory:'\\); db.exec\\('CREATE TABLE t \\(id INTEGER PRIMARY KEY, name TEXT\\)'\\); db.prepare\\('INSERT INTO t \\(name\\) VALUES \\(?\\)'\\).run\\('test'\\); const row = db.prepare\\('SELECT * FROM t'\\).get\\(\\); console.log\\('OK:', JSON.stringify\\(row\\)\\);\")",
+      "Bash(echo \"Server PID: $!\")",
+      "Bash(taskkill /F /IM node.exe /T)",
+      "PowerShell(Stop-Process -Force)",
+      "Bash(node -e ' *)",
+      "Bash(curl -s http://localhost:3001/api/services)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "Bash(taskkill //F //IM node.exe)",
+      "Bash(node booking-system/server.js)",
+      "WebFetch(domain:images.unsplash.com)",
+      "WebFetch(domain:unsplash.com)",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git config *)"
+    ]
+  }
+}
